@@ -1,0 +1,5 @@
+tests/node_modules/
+tests/last-run.json
+tests/install.log
+tests/phone-preview.png
+.DS_Store
